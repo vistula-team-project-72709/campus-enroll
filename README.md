@@ -15,10 +15,10 @@ Both of us worked on the database design, the queries and the application. The G
 
 ## Links
 
-- GitHub repository: https://github.com/vistula-team-project-71608/campus-enroll
-- Team repository (Artem Yuhai, 72709): https://github.com/vistula-team-project-72709/campus-enroll
+- GitHub repository: https://github.com/vistula-team-project-72709/campus-enroll
+- Teammate repository (Kyrylo Yun, 71608): https://github.com/vistula-team-project-71608/campus-enroll
 - YouTube recording: https://www.youtube.com/watch?v=QVOwCowCoWY
-- PowerPoint presentation: [presentation.pptx](presentation.pptx) (https://github.com/vistula-team-project-71608/campus-enroll/blob/main/presentation.pptx)
+- PowerPoint presentation: [presentation.pptx](https://github.com/vistula-team-project-72709/campus-enroll/blob/main/presentation.pptx)
 - PDF copy: [presentation.pdf](presentation.pdf)
 
 ## Learning objectives
@@ -62,7 +62,7 @@ After watching the presentation you should be able to:
 - 42:31 What we learned and next steps
 - 44:08 Summary and references
 
-Total length: 45 minutes. The same list can be pasted into the YouTube description as chapters.
+Total length: 45 minutes.
 
 ## Application overview
 
@@ -109,7 +109,7 @@ ORDER BY c.code;
 - A web browser
 
 ```powershell
-git clone https://github.com/vistula-team-project-71608/campus-enroll.git
+git clone https://github.com/vistula-team-project-72709/campus-enroll.git
 cd campus-enroll
 python app.py
 ```
@@ -203,4 +203,4 @@ campus-enroll/
 - Python `sqlite3` module: https://docs.python.org/3/library/sqlite3.html
 - Python `http.server` module: https://docs.python.org/3/library/http.server.html
 
-All student names and emails in the sample data are fictional.
+The narration was generated with Microsoft neural text-to-speech voices from our own script. All student names and emails in the sample data are fictional.
