@@ -17,7 +17,7 @@ Both of us worked on the database design, the queries and the application. The G
 
 - GitHub repository: https://github.com/vistula-team-project-72709/campus-enroll
 - Teammate repository (Kyrylo Yun, 71608): https://github.com/vistula-team-project-71608/campus-enroll
-- YouTube recording: Link pending.
+- YouTube recording: https://youtu.be/QVOwCowCoWY
 - PowerPoint presentation: [presentation.pptx](https://github.com/vistula-team-project-72709/campus-enroll/blob/main/presentation.pptx)
 - PDF copy: [presentation.pdf](presentation.pdf)
 
